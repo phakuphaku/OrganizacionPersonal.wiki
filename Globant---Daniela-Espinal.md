@@ -6,11 +6,11 @@ Investigar Microservicios
 
 
 # GLOBANT TECNICA
-metodos defailt
-clase final y metodos final.
-streams y lambdas investigar.<<<<<<<<<<<<<
-formas normales.BD.
-split dolares.
-primero se pagan impuestos, luego viene el split de dolares.
-optativo oficina
-informe recruiting
+* metodos defailt
+* clase final y metodos final.
+* streams y lambdas investigar.<<<<<<<<<<<<<
+* formas normales.BD.
+* split dolares.
+* primero se pagan impuestos, luego viene el split de dolares.
+* optativo oficina
+* informe recruiting
